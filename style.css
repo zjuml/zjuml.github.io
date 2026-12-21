@@ -94,10 +94,16 @@ h2 {
 }
 h2 span { font-size: 0.88em; }
 h3 { margin: 21px 0 10px; font-size: 18px; }
-.news, .degrees { padding: 0; list-style: none; }
-.news li, .degrees li { display: flex; align-items: baseline; gap: 14px; }
-.news time, .years { min-width: 65px; font-variant-numeric: tabular-nums; font-style: italic; color: #596575; }
-.years { min-width: 84px; white-space: nowrap; }
+.ccf { color: #e00000; font-weight: 700; white-space: nowrap; }
+.news { padding-left: 1.55em; list-style: disc; }
+.news li + li { margin-top: 0.45em; }
+.news time { font-variant-numeric: tabular-nums; font-style: italic; margin-right: 0.65em; white-space: nowrap; }
+.news .celebrate { white-space: nowrap; margin-right: 0.45em; }
+.news a { color: inherit; text-decoration: none; }
+.news a:hover, .news a:focus-visible { color: var(--blue); text-decoration: underline; }
+.degrees { padding: 0; list-style: none; }
+.degrees li { display: flex; align-items: baseline; gap: 14px; }
+.years { font-variant-numeric: tabular-nums; font-style: italic; color: #596575; min-width: 84px; white-space: nowrap; }
 .directory { display: flex; flex-wrap: wrap; column-gap: 23px; row-gap: 6px; font-size: 15px; }
 .papers { margin: 0; list-style: none; padding: 0; }
 .papers li { display: flex; gap: 7px; margin-bottom: 14px; }
@@ -183,8 +189,8 @@ footer {
   h2 { font-size: 20px; margin-top: 23px; }
   h3 { font-size: 17px; }
   main ul { padding-left: 20px; }
-  .news li, .degrees li { gap: 9px; }
-  .news time { min-width: 58px; }
+  .degrees li { gap: 9px; }
+  .news time { margin-right: 0.4em; }
   .papers li { gap: 4px; }
   .directory { gap: 7px 16px; }
 }
