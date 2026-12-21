@@ -102,7 +102,7 @@ h3 { margin: 21px 0 10px; font-size: 18px; }
 .papers { margin: 0; list-style: none; padding: 0; }
 .papers li { display: flex; gap: 7px; margin-bottom: 14px; }
 .papers li:target { background: #f3f7fc; outline: 4px solid #f3f7fc; }
-.ref { flex: 0 0 35px; white-space: nowrap; color: var(--title); font-weight: bold; }
+.ref { flex: 0 0 2.65em; white-space: nowrap; color: var(--title); font-weight: bold; }
 footer {
   display: flex;
   align-items: baseline;
